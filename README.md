@@ -1,6 +1,7 @@
 # kou movement
 
-Windows向けの高速ファイル移動ソフト。
+Windows向けの高速ファイル移動/コピーソフト。
+作成にcodexを利用しました。
 
 ## Features
 - 高速ファイル移動
